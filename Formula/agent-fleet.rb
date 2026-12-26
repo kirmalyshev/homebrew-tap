@@ -24,8 +24,8 @@ class AgentFleet < Formula
   homepage "https://github.com/kirmalyshev/agent-fleet"
   # The Linux program is the URL of every other system too, for Homebrew wants one to read the
   # formula at all; `ReleasedPlatform` refuses those systems.
-  url "https://github.com/kirmalyshev/agent-fleet/releases/download/v0.1.1/agent-fleet-x86_64-unknown-linux-gnu"
-  sha256 "4d5a285dde8e3f863ce03d6e13f906f8e009c9da5dd9b2f1e0a600235a52307f"
+  url "https://github.com/kirmalyshev/agent-fleet/releases/download/0.1.2/agent-fleet-x86_64-unknown-linux-gnu"
+  sha256 "854bfe297e0bd34f9cfeb9dd79df6f01881e800382082a8e734799b4f7fef0d7"
   license "MIT"
 
   depends_on "gh"
@@ -35,8 +35,8 @@ class AgentFleet < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kirmalyshev/agent-fleet/releases/download/v0.1.1/agent-fleet-aarch64-apple-darwin"
-      sha256 "1de3df89d14a4a7b086fa1f76845db51d1ede8b1b4fc35d2fd27904162db02bc"
+      url "https://github.com/kirmalyshev/agent-fleet/releases/download/0.1.2/agent-fleet-aarch64-apple-darwin"
+      sha256 "844432b6c357d5ee23e8d7ad7e06f7a35092650b4c7dac79222b7c3d366c54ab"
     end
   end
 
@@ -51,7 +51,7 @@ class AgentFleet < Formula
 
   def caveats
     <<~EOS
-      Next: run `agent-fleet init`, then follow the start page:
+      Next: run `agent-fleet setup` in your repository's checkout. The start page:
         #{homepage}/blob/main/docs/START.md
       It updates only with `brew upgrade agent-fleet`. Run one release on every machine.
     EOS
