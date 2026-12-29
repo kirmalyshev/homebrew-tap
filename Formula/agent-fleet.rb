@@ -24,8 +24,8 @@ class AgentFleet < Formula
   homepage "https://github.com/kirmalyshev/agent-fleet"
   # The Linux program is the URL of every other system too, for Homebrew wants one to read the
   # formula at all; `ReleasedPlatform` refuses those systems.
-  url "https://github.com/kirmalyshev/agent-fleet/releases/download/0.1.10/agent-fleet-x86_64-unknown-linux-gnu"
-  sha256 "d5fa28f50f278ef3c9a35a4a3905bcf644b949a4a7eb4f48703c52c3e384dde2"
+  url "https://github.com/kirmalyshev/agent-fleet/releases/download/0.1.11/agent-fleet-x86_64-unknown-linux-gnu"
+  sha256 "5d7586566100bd693222f005e2b154021d7e04dc25720a8260ff39e53ba39b14"
   license "MIT"
 
   depends_on "gh"
@@ -35,8 +35,8 @@ class AgentFleet < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kirmalyshev/agent-fleet/releases/download/0.1.10/agent-fleet-aarch64-apple-darwin"
-      sha256 "70b297b5c6e424e6c88d693499a90242e260ea5404e0f6f84cdf4b47a908d404"
+      url "https://github.com/kirmalyshev/agent-fleet/releases/download/0.1.11/agent-fleet-aarch64-apple-darwin"
+      sha256 "83b52413989517168b70523285f228db9c0bdd9157c99aa5d8158a32f4a8b241"
     end
   end
 
